@@ -20,7 +20,7 @@ Produces the following `$ampHtml` string:
 
 If you need to customize conversions or use a non-default amp extension converter packaged with this library, you can customize the `Predmond\HtmlToAmp\Environment` that the converter uses to process conversions.
 
-```
+```php
 use Predmond\HtmlToAmp\{Environment,AmpConverter};
 use Predmond\HtmlToAmp\Extensions\CloudinaryImageConverter;
 
