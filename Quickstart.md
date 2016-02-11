@@ -45,4 +45,4 @@ Converters are covered in more detail (see converters) later on; an example outp
 </amp-img>
 ```
 
-__Note: The converters and extensions don't have any configuration at this time, but use some decent defaults.__
+__Note: The converters and extensions don't have any configuration at this time, but they use decent defaults.__
