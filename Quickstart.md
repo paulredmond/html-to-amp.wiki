@@ -13,7 +13,13 @@ $ampHtml = $converter->convert($html);
 Produces the following `$ampHtml` string:
 
 ```html
-<amp-img src="https://www.placecage.com/c/300/300" width="300" height="300" alt="Crazy Cage!"></amp-img>
+<amp-img
+  src="https://www.placecage.com/c/300/300"
+  width="300"
+  height="300"
+  alt="Crazy Cage!"
+>
+</amp-img>
 ```
 
 ### Customizing the Conversions
